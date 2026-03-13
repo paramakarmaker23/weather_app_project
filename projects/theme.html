@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <div class="top-section">
+        <video
+          class="banner"
+          autoplay
+          muted
+          loop
+          playsinline
+          poster="../images/weather2.jpg"
+        >
+          <source
+            src="../images/18461562-uhd_3840_2160_30fps.mp4"
+            type="video/mp4"
+          />
+        </video>
+        <div class="top-content">
+          <h1>Toggle</h1>
+          <nav>
+            <ul>
+              <li><a href="../index.html">Home</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="daily.html">Weather Chart</a></li>
+              <li><a href="theme.html" aria-current="page">Theme</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+      <div class="theme-box">
+        <p>Select a theme</p>
+        <div class="theme-box-buttons">
+          <button onclick="setLight()">Light Mode</button>
+          <button onclick="setDark()">Dark Mode</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="../js/theme.js"></script>
+  </body>
+</html>

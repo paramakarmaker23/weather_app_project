@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <div class="top-section">
+        <video
+          class="banner"
+          autoplay
+          muted
+          loop
+          playsinline
+          poster="images/weather2.jpg"
+        >
+          <source
+            src="images/18461562-uhd_3840_2160_30fps.mp4"
+            type="video/mp4"
+          />
+        </video>
+        <div class="top-content">
+          <h1>Weather App</h1>
+          <nav>
+            <ul>
+              <li>
+                <a href="index.html" aria-current="page">Home</a>
+              </li>
+              <li><a href="projects/about.html">About</a></li>
+              <li><a href="projects/daily.html">Weather Chart</a></li>
+              <li><a href="projects/theme.html">Theme</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+
+      <div class="search-box">
+        <input
+          type="text"
+          id="cityInput"
+          placeholder="Please enter a city name"
+          spellcheck="false"
+        />
+        <button onclick="getWeather()">Search</button>
+      </div>
+
+      <div id="error"></div>
+
+      <div id="result" hidden>
+        <h1 id="cityName"></h1>
+        <p id="temp"></p>
+        <p id="minmax"></p>
+        <p id="desc"></p>
+        <p id="humidity"></p>
+        <p id="wind"></p>
+        <p id="rain"></p>
+        <img id="icon" alt="Weather Icon" src="images/weather2.jpg" />
+      </div>
+
+      <div id="hourly"></div>
+    </div>
+
+    <script src="js/script.js"></script>
+    <script src="js/theme.js"></script>
+  </body>
+</html>

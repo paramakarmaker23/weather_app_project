@@ -1,0 +1,228 @@
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(#6fb0e8, #e2ba98, #aee4e7);
+    margin:0;
+    color: #fff;
+    text-align: center;
+}
+.app{min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0 20px 20px;
+    box-sizing: border-box;
+    text-align: center;
+
+}
+#hourly{
+    display: flex;
+    margin-top: 20px;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    text-align: center;
+}
+
+#hourly h2{
+    flex-basis: 100%;
+    margin: 0 0 10px 0;
+}
+.hour-row{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: rgba(0, 0, 0, 0.25);
+    padding: 8px 10px;
+    min-width: 80px;
+    font-size: 0.85rem;
+}
+.hour-row img{
+    width:40px;
+    height: 40px;
+}
+.top-section{
+    height: 50vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    width:100vw;
+    overflow: hidden;
+}
+.top-content{
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    color:#fff;
+    text-shadow: 0 3px 12px rgba(0, 0, 0, 0.9);
+}
+
+.banner{
+    width: 100%;
+    object-fit: cover;
+    height: 100%;
+    opacity: 0.65;
+    border-radius: 0 0 15px 15px;
+    position: absolute;
+    object-position: bottom;
+    top: 0;
+    left: 0;
+}
+h1 {
+    margin-top: 0;
+    font-size: 2.5rem;
+    font-weight:bold;
+    padding: 10px 20px;
+    background: rgba(0, 0, 0, 0.35);
+    border-radius: 10px;
+}
+nav a {
+    color: #ffffff;
+    background:rgba(255,255, 255, 0.2);
+    padding:8px 10px;
+    border-radius: 8px;
+    text-decoration:none;
+    margin:10px;
+    display: inline-block;
+}
+nav ul{
+    list-style: none;
+    padding: 0;
+    display: flex;
+    gap: 15px;
+    margin:10px 0 0;
+    justify-content: center;
+    align-items: center;
+
+}
+
+nav a:hover{
+    background: rgba(255,255, 255, 0.35);
+}
+
+.search-box{
+    margin: 30px 0;
+}
+
+input{
+    padding: 10px;
+    width: 200px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    font-size: 1rem;
+}
+button{
+    padding: 10px 15px;
+    font-size: 1rem;
+    margin-left: 10px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background: #ffffff;
+    color: #333;
+    font-weight: bold;
+    transition: 0.2s;
+
+}
+button:hover{
+    background: #ddd;
+
+}
+#result{
+    background: rgba(0,0,0,0.2);
+    padding: 20px;
+    width: 350px;
+    margin: 0 auto;
+    border-radius: 15px;
+    margin-bottom: 40px;
+
+}
+#result h1{
+    font-size: 1.8rem;
+    margin-bottom: 10px ;
+}
+
+#result p{
+    margin: 4px 0;
+}
+
+#result img{
+    width: 100px;
+}
+#error{
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #ffdddd;
+    margin-bottom: 10px;
+}
+.about-container{
+    background: rgba(0, 0, 0, 0.35);
+    padding: 20px;
+    width: 80%;
+    max-width: 700px;
+    margin: 30px auto;
+    border-radius: 15px;
+    text-align: center;
+    color: white;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+    backdrop-filter: blur(10px);
+
+}
+.about-container h2,
+.about-container h3{
+    text-align: center;
+    margin-bottom: 10px;
+
+}
+.about-container ul{
+    display: inline-block;
+    text-align: left;
+    margin: 10px 0 20px;
+    list-style-position: outside;
+    padding-left: 20px;
+    line-height: 1.6em;
+
+}
+.theme-box{
+    margin-top: 15px;
+    display: flex;
+    gap:10px;
+    flex-direction: column;
+    align-items: center;
+}
+.theme-box-buttons button{
+    padding: 12px 25px;
+    font-size: 18px;
+    margin:5px;
+    cursor: pointer;
+    border-radius: 8px;
+
+}
+.theme-box-buttons{
+    display: flex;
+    gap: 10px;
+}
+
+body.light{
+   background: linear-gradient(#8cadcc, #ecc7a9, #8eb5b8);
+    color: #111;
+}
+body.dark{
+    background-color: black;
+    color: white;
+}
+body.dark .app{
+    background: #3e3939;
+}
+body.light .app{
+    background: transparent;
+}
+a[aria-current="page"]{
+    font-weight: bold;
+    text-decoration: underline;
+}
+#dailyChart{max-width: 700px; width: 100%;}
